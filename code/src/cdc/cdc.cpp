@@ -399,7 +399,7 @@ void USB_IRQProcessHandler( void )
 				{
 					len = usb_irq_len[i];
 					processCDCData(Ep1OUTDataBuf, len);
-					sendCDCData(Ep1OUTDataBuf, len);	//echo
+					//sendCDCData(Ep1OUTDataBuf, len);	//echo
 
 					Ep1DataOUTFlag = 1;
 					Ep1DataOUTLen = len;
